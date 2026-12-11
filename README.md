@@ -3,7 +3,7 @@
 **Backend Developer (PHP / Laravel) · Full-Stack Web Systems**  
 Mansoura, Egypt
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdallah%20Osama-0A66C2?style=flat-square)](https://www.linkedin.com/in/abdallah-osama-0a9329365/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdallah%20Osama-0A66C2?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8+PC9zdmc+)](https://www.linkedin.com/in/abdallah-osama-0a9329365/)
 [![Email](https://img.shields.io/badge/Email-abdallahosama257%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:abdallahosama257@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Abdallah257-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Abdallah257)
 
@@ -35,7 +35,7 @@ Backend Developer specializing in **PHP**, **Laravel**, **MySQL**, and **RESTful
 
 | Repository | Overview | Key Highlights |
 | :--- | :--- | :--- |
-| **[Task-Management-System-API](https://github.com/Abdallah257/Task-Management-System-API)** | Production-style Task & Project Management REST API (`Laravel 12`) | Sanctum auth, invokable single-action controllers, Service Layer, soft deletes, hourly overdue task queue jobs & notifications, Postman collection, **5 PHPUnit Feature Test suites** |
+| **[Task-Management-System-API](https://github.com/Abdallah257/Task-Management-System-API)** | Production-style Task & Project Management REST API (`Laravel 12`) | Sanctum auth, invokable single-action controllers, Service Layer, soft deletes, hourly overdue task queue jobs & notifications, Postman collection, **14 PHPUnit tests (56 assertions)** |
 | **[subscription-engine](https://github.com/Abdallah257/subscription-engine)** | SaaS Subscription Lifecycle Engine (`Laravel 12`) | Multi-currency plans (`EGP`/`USD`/`AED`), PHP Backed Enums (`trialing`, `active`, `past_due`, `canceled`), 3-day grace period, Repository pattern, daily scheduled lifecycle command |
 | **[laravel-clean-architecture-boilerplate](https://github.com/Abdallah257/laravel-clean-architecture-boilerplate)** | Reusable Laravel 12 Clean API Starter Template | Dynamic `routes/api/v1/` autoloading, invokable CRUD demo, standardized `ApiResponse` trait, JWT Auth, Laravel Reverb WebSockets, DomPDF (`ar-php`), Excel export |
 
